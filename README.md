@@ -28,42 +28,76 @@
 <details>
   <summary> Share Contents</summary>
 
-    * Details will be added later.
+    * Upload course materials with a title, course code, description, and file.
+    * Browse and search approved materials, and leave comments or reactions.
 </details>
 
 
 <details>
   <summary> Request Contents</summary>
 
-    * Details will be added later.
+    * Details of the content-request workflow will be added later.
 </details>
 
 <details>
   <summary> Track Results</summary>
 
-    * Details will be added later.
+    * Organize semesters, courses, and assessments, and record expected and obtained marks.
 </details>
 
 <details>
   <summary> Content Suggestion</summary>
 
-    * Details will be added later.
+    * Submitted course materials can be reviewed before being shared with other students.
 </details>
 
 <details>
   <summary> Visualize Progression</summary>
 
-    * Details will be added later.
+    * View expected and obtained GPA and CGPA, and explore hypothetical results.
 </details>
 
 <details>
   <summary> Study Group</summary>
 
-    * Details will be added later.
+    * Create or join course study groups and chat with group members or classmates.
 </details>
 
 &nbsp;
 &nbsp;
+## 🚀 **Run Locally**
+
+You will need Python, Node.js, and npm installed.
+
+1. Create and activate a virtual environment:
+
+   ```bash
+   python -m venv .venv
+   ```
+
+   On Windows, activate it with:
+
+   ```powershell
+   .venv\Scripts\Activate.ps1
+   ```
+
+2. Install dependencies, build the CSS, and prepare the database:
+
+   ```bash
+   pip install -r requirements.txt
+   npm install
+   python build.py
+   python manage.py migrate
+   ```
+
+3. Start the development server:
+
+   ```bash
+   python manage.py runserver
+   ```
+
+4. Visit `http://127.0.0.1:8000/install/` to configure the university and create the initial administrator account.
+
 <!-- 
 ## ⬇ **Downloads**
 </strong>Will be added later</strong>
