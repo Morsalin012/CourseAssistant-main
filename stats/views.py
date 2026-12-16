@@ -1,5 +1,7 @@
+from django.contrib import messages
 from django.contrib.auth.decorators import login_required
-from django.shortcuts import render, redirect
+from django.shortcuts import render, redirect, get_object_or_404
+from django.utils.dateparse import parse_date
 
 from base.models import What_if
 from chat.models import Study_Group, Participant
@@ -21,6 +23,8 @@ def stats(request):
     if request.method == 'POST':
         if 'add_semester' in request.POST:
             add_semester(request)
+        if 'edit_semester' in request.POST:
+            edit_semester(request)
         if 'delete_semester' in request.POST:
             delete_semester(request)
         if 'add_what_if' in request.POST:
@@ -169,6 +173,28 @@ def add_semester(request):
     obj = Semester(name=semester, start_date=start_date, end_date=end_date, is_running=is_running,
                    auto_add_to_group=auto_add_to_group, user=user)
     obj.save()
+
+
+def edit_semester(request):
+    semester = get_object_or_404(
+        Semester,
+        id=request.POST.get('semester_id'),
+        user=request.user,
+    )
+    name = request.POST.get('semester_name', '').strip()
+    start_date = parse_date(request.POST.get('semester_start_date', ''))
+    end_date = parse_date(request.POST.get('semester_end_date', ''))
+
+    if not name or len(name) > 20 or not start_date or not end_date or start_date > end_date:
+        messages.error(request, 'Enter a semester name and a valid date range.')
+        return
+
+    semester.name = name
+    semester.start_date = start_date
+    semester.end_date = end_date
+    semester.is_running = request.POST.get('is_semester_running') == 'on'
+    semester.auto_add_to_group = request.POST.get('auto_add_to_group') == 'on'
+    semester.save()
 
 
 def delete_semester(request):
