@@ -122,8 +122,20 @@ You will need Python, Node.js, and npm installed.
   ### Assessment
   [![Assessment page](screenshots/assessment.png)](screenshots/assessment.png)
 
+  ### Assessment types
+  [![Assessment types](screenshots/assessment-types.png)](screenshots/assessment-types.png)
+
+  ### Assessment mark distribution
+  [![Assessment mark distribution](screenshots/assessment-distribution.png)](screenshots/assessment-distribution.png)
+
   ### Semester
   [![Semester page](screenshots/semester.png)](screenshots/semester.png)
+
+  ### Semester GPA chart
+  [![Semester GPA chart](screenshots/semester-gpa.png)](screenshots/semester-gpa.png)
+
+  ### Course GPA
+  [![Course GPA](screenshots/course-gpa.png)](screenshots/course-gpa.png)
 
   ### Home with shared content
   [![Home page with shared content](screenshots/home-content.png)](screenshots/home-content.png)
