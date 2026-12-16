@@ -34,6 +34,13 @@
           <form action="{% url 'login' %}" method="POST" class="sign-in-form">
             {% csrf_token %}
             <h2 class="title">Sign in</h2>
+            {% if messages %}
+              <div class="auth-messages" role="alert">
+                {% for message in messages %}
+                  <p>{{ message }}</p>
+                {% endfor %}
+              </div>
+            {% endif %}
             <div class="input-field">
               <i class="fas fa-user"></i>
               <input type="text" name="email" placeholder="Email" />

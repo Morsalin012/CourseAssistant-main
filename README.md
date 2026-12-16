@@ -107,7 +107,27 @@ You will need Python, Node.js, and npm installed.
 
 &nbsp;
 ## 🖼️ **Screenshots**
-<strong><a href="#" target="_blank" rel="noopener">Click Here to View All Screenshots</a></strong>
+<details id="screenshots-gallery">
+  <summary><strong>Click here to view my screenshots</strong></summary>
+
+  ### Sign in
+  [![Sign-in page](screenshots/sign-in.png)](screenshots/sign-in.png)
+
+  ### Home
+  [![Home page without content](screenshots/home-empty.png)](screenshots/home-empty.png)
+
+  ### Profile
+  [![Profile page](screenshots/profile.png)](screenshots/profile.png)
+
+  ### Assessment
+  [![Assessment page](screenshots/assessment.png)](screenshots/assessment.png)
+
+  ### Semester
+  [![Semester page](screenshots/semester.png)](screenshots/semester.png)
+
+  ### Home with shared content
+  [![Home page with shared content](screenshots/home-content.png)](screenshots/home-content.png)
+</details>
 
 &nbsp;
 ## ⁉️ **FAQ**
